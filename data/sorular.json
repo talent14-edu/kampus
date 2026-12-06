@@ -1,0 +1,342 @@
+{
+  "surum": 1,
+  "not": "Faz 0 örnek soru seti. Faz 1'de bu dosyanın yerini AI-LA'dan gelen, öğretmen onaylı sorular alacak. Onay durumu 'onaylandi' olmayan soru tahtaya çıkmaz.",
+  "dersler": {
+    "math": {
+      "ad": "Matematik",
+      "raporAdi": "Matematik ve Geometri",
+      "oda": "101",
+      "baslik": "Matematik Dersi (101)",
+      "altBaslik": "Kürsü & Soru Çözümü",
+      "ikon": "📐",
+      "konu": "Denklemler, Pisagor ve çember",
+      "soruSayisi": 3,
+      "sorular": [
+        {
+          "id": "mat-01",
+          "q": "Bir dik üçgende dik kenarlar 6 cm ve 8 cm ise hipotenüs uzunluğu kaç cm'dir?",
+          "opts": ["9 cm", "10 cm", "12 cm", "14 cm"],
+          "ans": 1,
+          "exp": "Pisagor teoremine göre: √(6² + 8²) = √(36 + 64) = √100 = 10 cm!",
+          "ipucu": "Dik üçgende kenarlar doğrudan toplanmaz. Önce dik kenarların karelerini al, sonra topla.",
+          "konu": "Pisagor bağıntısı",
+          "zorluk": 2,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ahmet Hoca" }
+        },
+        {
+          "id": "mat-02",
+          "q": "2x + 14 = 30 denkleminde x kaçtır?",
+          "opts": ["6", "8", "10", "12"],
+          "ans": 1,
+          "exp": "2x = 30 - 14 = 16 => x = 8.",
+          "ipucu": "Önce 14'ü eşitliğin öbür tarafına geçir, sonra iki tarafı 2'ye böl.",
+          "konu": "Birinci dereceden denklemler",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ahmet Hoca" }
+        },
+        {
+          "id": "mat-03",
+          "q": "Yarıçapı r = 5 olan bir dairenin çevresi nedir? (π = 3 alınız)",
+          "opts": ["15", "25", "30", "75"],
+          "ans": 2,
+          "exp": "Dairenin çevresi 2 * π * r = 2 * 3 * 5 = 30.",
+          "ipucu": "Alan formülüyle karıştırma: çevre için yarıçap kare alınmaz, 2 ve π ile çarpılır.",
+          "konu": "Çember ve daire",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ahmet Hoca" }
+        },
+        {
+          "id": "mat-04",
+          "q": "Uzunluğu 12 cm, genişliği 5 cm olan bir dikdörtgenin köşegeni kaç cm'dir?",
+          "opts": ["11 cm", "13 cm", "15 cm", "17 cm"],
+          "ans": 1,
+          "exp": "Köşegen dikdörtgeni iki dik üçgene böler: √(12² + 5²) = √(144 + 25) = √169 = 13 cm.",
+          "ipucu": "Köşegen, kenarları 12 ve 5 olan bir dik üçgenin hipotenüsüdür.",
+          "konu": "Pisagor bağıntısı",
+          "zorluk": 2,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ahmet Hoca" }
+        },
+        {
+          "id": "mat-05",
+          "q": "3x − 7 = 2x + 5 denkleminde x kaçtır?",
+          "opts": ["−2", "2", "8", "12"],
+          "ans": 3,
+          "exp": "x'li terimleri bir tarafa, sayıları diğer tarafa topla: 3x − 2x = 5 + 7, yani x = 12.",
+          "ipucu": "2x'i sol tarafa, −7'yi sağ tarafa geçir. Taraf değiştiren terimin işareti değişir.",
+          "konu": "Birinci dereceden denklemler",
+          "zorluk": 2,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ahmet Hoca" }
+        },
+        {
+          "id": "mat-06",
+          "q": "Alanı 49 cm² olan bir karenin çevresi kaç cm'dir?",
+          "opts": ["14 cm", "28 cm", "49 cm", "196 cm"],
+          "ans": 1,
+          "exp": "Kenar = √49 = 7 cm. Çevre = 4 × 7 = 28 cm.",
+          "ipucu": "Önce alandan bir kenarın uzunluğunu bul. Karenin dört eş kenarı var.",
+          "konu": "Alan ve çevre",
+          "zorluk": 1,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ahmet Hoca" }
+        }
+      ]
+    },
+    "science": {
+      "ad": "Fen Bilimleri",
+      "raporAdi": "Fen Bilimleri ve Fizik",
+      "oda": "102",
+      "baslik": "Fen Bilimleri & Fizik Labı (102)",
+      "altBaslik": "Deney & Teori Sınavı",
+      "ikon": "🧪",
+      "konu": "Madde, kuvvet ve canlılar",
+      "soruSayisi": 3,
+      "sorular": [
+        {
+          "id": "fen-01",
+          "q": "Suyun kimyasal formülü ve moleküler yapısı hangisidir?",
+          "opts": ["CO₂ (Karbondioksit)", "H₂O (İki Hidrojen, Bir Oksijen)", "NaCl (Sodyum Klorür)", "CH₄ (Metan)"],
+          "ans": 1,
+          "exp": "Su molekülü iki hidrojen ve bir oksijen atomunun kovalent bağıyla (H₂O) oluşur.",
+          "ipucu": "Suyun elektrolizinde hidrojen ve oksijen gazı açığa çıkar. Hangi seçenekte ikisi birden var?",
+          "konu": "Bileşikler",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Selin Hoca" }
+        },
+        {
+          "id": "fen-02",
+          "q": "Dünya yüzeyindeki ortalama yerçekimi ivmesi (g) yaklaşık kaç m/s²'dir?",
+          "opts": ["5.2 m/s²", "9.8 m/s²", "12.4 m/s²", "15.0 m/s²"],
+          "ans": 1,
+          "exp": "Dünya'da standart yerçekimi ivmesi yaklaşık 9.80665 m/s² olarak kabul edilir.",
+          "ipucu": "Soru çözerken g genellikle 10 m/s²'ye yuvarlanır. Gerçek değer buna çok yakındır.",
+          "konu": "Kuvvet ve hareket",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Selin Hoca" }
+        },
+        {
+          "id": "fen-03",
+          "q": "Bitkilerin güneş ışığı ve klorofil yardımıyla besin üretmesi sürecine ne denir?",
+          "opts": ["Fermantasyon", "Oksidasyon", "Fotosentez", "Süblimleşme"],
+          "ans": 2,
+          "exp": "Fotosentez sayesinde bitkiler su ve karbondioksiti glikoz ve oksijene dönüştürür.",
+          "ipucu": "Kelimenin başındaki 'foto' ışık anlamına gelir.",
+          "konu": "Canlılarda enerji",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Selin Hoca" }
+        },
+        {
+          "id": "fen-04",
+          "q": "Ses dalgaları aşağıdaki ortamların hangisinde yayılamaz?",
+          "opts": ["Su", "Hava", "Demir", "Boşluk (vakum)"],
+          "ans": 3,
+          "exp": "Ses mekanik bir dalgadır ve yayılmak için titreşecek tanecikler gerekir. Boşlukta tanecik olmadığı için ses yayılmaz.",
+          "ipucu": "Ses, taneciklerin birbirini titreştirmesiyle ilerler. Hangi ortamda neredeyse hiç tanecik yok?",
+          "konu": "Ses",
+          "zorluk": 1,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Selin Hoca" }
+        },
+        {
+          "id": "fen-05",
+          "q": "Hücrede enerji üretiminden sorumlu organel hangisidir?",
+          "opts": ["Ribozom", "Mitokondri", "Golgi cisimciği", "Lizozom"],
+          "ans": 1,
+          "exp": "Mitokondri, hücresel solunumla besinlerdeki enerjiyi hücrenin kullanabileceği ATP'ye dönüştürür.",
+          "ipucu": "Bu organel hücresel solunumun gerçekleştiği yerdir ve sık sık 'hücrenin enerji santrali' diye anılır.",
+          "konu": "Hücre",
+          "zorluk": 1,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Selin Hoca" }
+        },
+        {
+          "id": "fen-06",
+          "q": "Kütlesi 2 kg olan bir cisme 10 N net kuvvet uygulanırsa cismin ivmesi kaç m/s² olur?",
+          "opts": ["2 m/s²", "5 m/s²", "10 m/s²", "20 m/s²"],
+          "ans": 1,
+          "exp": "Newton'un ikinci yasası: F = m × a, yani a = F / m = 10 / 2 = 5 m/s².",
+          "ipucu": "F = m × a bağıntısında ivmeyi yalnız bırak.",
+          "konu": "Kuvvet ve hareket",
+          "zorluk": 2,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Selin Hoca" }
+        }
+      ]
+    },
+    "coding": {
+      "ad": "Bilişim",
+      "raporAdi": "Bilişim ve Yazılım",
+      "oda": "103",
+      "baslik": "Bilişim & Kodlama Labı (103)",
+      "altBaslik": "Algoritma & Programlama",
+      "ikon": "💻",
+      "konu": "Döngüler, koşullar ve sayı sistemleri",
+      "soruSayisi": 3,
+      "sorular": [
+        {
+          "id": "bil-01",
+          "q": "Programlamada hangisi döngü (loop) yapısı oluşturmak için kullanılır?",
+          "opts": ["if / else", "for / while", "return", "const"],
+          "ans": 1,
+          "exp": "Bir kod bloğunu birden fazla kez tekrarlamak için for ve while döngüleri kullanılır.",
+          "ipucu": "Döngü, bir işi tekrar tekrar yapmak demek. Hangi seçenek 'için' ve 'olduğu sürece' anlamına geliyor?",
+          "konu": "Döngüler",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Emre Hoca" }
+        },
+        {
+          "id": "bil-02",
+          "q": "Aşağıdakilerden hangisi bir web sayfasının stil ve tasarımını tanımlar?",
+          "opts": ["HTML", "SQL", "CSS (Cascading Style Sheets)", "Python"],
+          "ans": 2,
+          "exp": "CSS, HTML elemanlarının renk, konum, animasyon ve görsel düzenini belirler.",
+          "ipucu": "HTML sayfanın iskeletini kurar. Soru renk ve düzeni soruyor.",
+          "konu": "Web teknolojileri",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Emre Hoca" }
+        },
+        {
+          "id": "bil-03",
+          "q": "İkili (Binary) sayı sisteminde 101 sayısı onluk tabanda kaça eşittir?",
+          "opts": ["3", "5", "6", "7"],
+          "ans": 1,
+          "exp": "(1 * 2²) + (0 * 2¹) + (1 * 2⁰) = 4 + 0 + 1 = 5.",
+          "ipucu": "Sağdan sola basamak değerleri 1, 2, 4 diye gider. 1 olan basamakların değerlerini topla.",
+          "konu": "Sayı sistemleri",
+          "zorluk": 2,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Emre Hoca" }
+        },
+        {
+          "id": "bil-04",
+          "q": "Python ve JavaScript'te bir listenin ilk elemanının indeksi kaçtır?",
+          "opts": ["0", "1", "−1", "Listenin uzunluğuna göre değişir"],
+          "ans": 0,
+          "exp": "Bu dillerde indeksler 0'dan başlar: liste[0] ilk elemandır.",
+          "ipucu": "Günlük hayatta saymaya 1'den başlarız, ama bu dillerde indeks ilk elemandan önceki uzaklığı gösterir.",
+          "konu": "Veri yapıları",
+          "zorluk": 1,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Emre Hoca" }
+        },
+        {
+          "id": "bil-05",
+          "q": "Onluk tabandaki 8 sayısının ikili (binary) karşılığı hangisidir?",
+          "opts": ["100", "111", "1000", "1010"],
+          "ans": 2,
+          "exp": "8 = 2³ olduğu için ikili tabanda 1'in ardından üç 0 gelir: 1000.",
+          "ipucu": "8, 2'nin kaçıncı kuvveti? İkili tabanda 2'nin kuvvetleri 1 ve ardından sıfırlarla yazılır.",
+          "konu": "Sayı sistemleri",
+          "zorluk": 2,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Emre Hoca" }
+        },
+        {
+          "id": "bil-06",
+          "q": "Bir koşula göre farklı kod çalıştırmak için hangi yapı kullanılır?",
+          "opts": ["for", "if / else", "function", "import"],
+          "ans": 1,
+          "exp": "if / else, koşul doğruysa bir bloğu, yanlışsa diğer bloğu çalıştırır.",
+          "ipucu": "Türkçesi 'eğer ... değilse' olan yapıyı düşün.",
+          "konu": "Koşullar",
+          "zorluk": 1,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Emre Hoca" }
+        }
+      ]
+    },
+    "history": {
+      "ad": "Tarih & Edebiyat",
+      "raporAdi": "Tarih ve Edebiyat",
+      "oda": "104",
+      "baslik": "Tarih & Edebiyat Dersi (104)",
+      "altBaslik": "Genel Kültür & Tarih",
+      "ikon": "📜",
+      "konu": "Cumhuriyet, dünya tarihi ve edebiyat",
+      "soruSayisi": 3,
+      "sorular": [
+        {
+          "id": "tar-01",
+          "q": "Türkiye Cumhuriyeti hangi yılda ilan edilmiştir?",
+          "opts": ["1919", "1920", "1923", "1938"],
+          "ans": 2,
+          "exp": "29 Ekim 1923 tarihinde Cumhuriyet resmen ilan edilmiştir.",
+          "ipucu": "Lozan Barış Antlaşması'nın imzalandığı yıl ile aynı yıl.",
+          "konu": "Cumhuriyet dönemi",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ayşe Hoca" }
+        },
+        {
+          "id": "tar-02",
+          "q": "Matbaayı hareketli harflerle modern hale getiren ve basım devrimini başlatan mucit kimdir?",
+          "opts": ["Johannes Gutenberg", "Isaac Newton", "Galileo Galilei", "Leonardo da Vinci"],
+          "ans": 0,
+          "exp": "Johannes Gutenberg 1440 yılında hareketli tipo baskı makinesini icat etmiştir.",
+          "ipucu": "15. yüzyılda Almanya'da yaşamış bir kuyumcu ve matbaacı.",
+          "konu": "Dünya tarihi",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ayşe Hoca" }
+        },
+        {
+          "id": "tar-03",
+          "q": "Dünyanın yedi harikasından biri olan Keops Piramidi hangi ülkededir?",
+          "opts": ["Yunanistan", "Mısır", "İtalya", "Irak"],
+          "ans": 1,
+          "exp": "Gize Piramitleri ve Keops Piramidi Mısır'ın Kahire kenti yakınlarında yer alır.",
+          "ipucu": "Firavunların ülkesi, Nil Nehri'nin kıyısında.",
+          "konu": "İlk uygarlıklar",
+          "zorluk": 1,
+          "kaynak": "Oyunun ilk soru havuzu",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ayşe Hoca" }
+        },
+        {
+          "id": "tar-04",
+          "q": "Türkiye Büyük Millet Meclisi hangi tarihte açılmıştır?",
+          "opts": ["19 Mayıs 1919", "23 Nisan 1920", "30 Ağustos 1922", "29 Ekim 1923"],
+          "ans": 1,
+          "exp": "TBMM, 23 Nisan 1920'de Ankara'da açılmıştır. Bu tarih Ulusal Egemenlik ve Çocuk Bayramı olarak kutlanır.",
+          "ipucu": "Bu tarih bugün Ulusal Egemenlik ve Çocuk Bayramı olarak kutlanıyor.",
+          "konu": "Kurtuluş Savaşı",
+          "zorluk": 1,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ayşe Hoca" }
+        },
+        {
+          "id": "tar-05",
+          "q": "İstanbul hangi yılda fethedilmiştir?",
+          "opts": ["1071", "1299", "1453", "1517"],
+          "ans": 2,
+          "exp": "İstanbul, 29 Mayıs 1453'te Fatih Sultan Mehmet tarafından fethedilmiştir.",
+          "ipucu": "Fetih Fatih Sultan Mehmet döneminde oldu. Bu tarih Orta Çağ'ın sonu olarak da kabul edilir.",
+          "konu": "Osmanlı tarihi",
+          "zorluk": 1,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ayşe Hoca" }
+        },
+        {
+          "id": "tar-06",
+          "q": "'Sefiller' romanının yazarı kimdir?",
+          "opts": ["Lev Tolstoy", "Victor Hugo", "Fyodor Dostoyevski", "Honoré de Balzac"],
+          "ans": 1,
+          "exp": "Sefiller (Les Misérables), Fransız yazar Victor Hugo'nun 1862'de yayımlanan romanıdır.",
+          "ipucu": "Roman Fransa'da geçer ve yazarı da Fransızdır. Notre-Dame'ın Çan Kulesi'ni de o yazmıştır.",
+          "konu": "Dünya edebiyatı",
+          "zorluk": 2,
+          "kaynak": "Örnek set",
+          "onay": { "durum": "onaylandi", "ogretmen": "Ayşe Hoca" }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "surum": 1,
+  "not": "Kuruma özel ayarlar. Whitelabel kurulumda okul adı, logo ve kurum rengi yalnızca bu dosyadan değişir.",
+  "kampusAdi": "AI-LA Kampüs",
+  "okul": {
+    "ad": "Demo Okulları",
+    "logo": "assets/aila/aila_mark.png",
+    "kurumRengi": "#981A1F",
+    "egitimYili": "2026-2027"
+  },
+  "altyapiImzasi": "AI-LA altyapısı ile geliştirilmiştir.",
+  "ogrenci": {
+    "ad": "Deniz Yılmaz",
+    "no": "1042",
+    "sinif": "11-A"
+  },
+  "dersProgrami": [
+    { "saat": "09:00", "ad": "1. Ders: Matematik (Oda 101)", "gorev": "Matematik sınıfına (101) git ve derse katıl", "tur": "math" },
+    { "saat": "10:15", "ad": "2. Ders: Fen & Fizik Labı (Oda 102)", "gorev": "Fen Laboratuvarına (102) geç ve deneye başla", "tur": "science" },
+    { "saat": "11:30", "ad": "Teneffüs: Kantin & Bahçe", "gorev": "Kantinden atıştırmalık al veya bahçede basket at", "tur": "recess" },
+    { "saat": "12:45", "ad": "3. Ders: Bilişim & Kodlama (Oda 103)", "gorev": "Bilişim Laboratuvarına (103) git ve kod yaz", "tur": "coding" },
+    { "saat": "14:00", "ad": "4. Ders: Tarih & Edebiyat (Oda 104)", "gorev": "Tarih sınıfına (104) geç ve sınava katıl", "tur": "history" },
+    { "saat": "15:15", "ad": "Günün Sonu: Serbest Zaman", "gorev": "Karne butonuna basarak notlarını incele!", "tur": "free" }
+  ]
+}

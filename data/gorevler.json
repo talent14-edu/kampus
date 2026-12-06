@@ -1,0 +1,54 @@
+{
+  "surum": 1,
+  "not": "Faz 0 örnek görevleri. Durum adları AI-LA öğrenci görev ekranındakilerle aynı. Faz 1'de liste öğrencinin AI-LA hesabından gelecek.",
+  "baslik": "Haftalık Görevler",
+  "etiket": "TYMM ile ilişkili",
+  "gorevler": [
+    {
+      "id": "gorev-tur-h3",
+      "baslik": "Oyunun kuralını anlat",
+      "ders": "Türkçe",
+      "hafta": 3,
+      "durum": "Onaylandı",
+      "puan": 100,
+      "ogretmenNotu": { "puan": "5/5", "metin": "Adımlar net, düzeltme gerekçen çok iyi." },
+      "kriterler": [
+        { "ad": "Görsel yükleme ve metin şartları", "zorunlu": true, "sonuc": "tamam", "gerekce": "1 görsel yüklendi; en az 1 görsel gerekiyor." },
+        { "ad": "Deneme görseli doğrulama", "zorunlu": true, "sonuc": "tamam", "gerekce": "Fotoğraf oyunun denendiği anı gösteriyor." },
+        { "ad": "Adım adım anlatım", "zorunlu": true, "sonuc": "tamam", "gerekce": "Kurallar 1., 2., 3. şeklinde sıralı ve açık." },
+        { "ad": "Gözlem kaydı analizi", "zorunlu": false, "sonuc": "tamam", "gerekce": "Oyunu kimin denediği ve nerede takıldığı yazılmış." },
+        { "ad": "Düzeltme gerekçesi", "zorunlu": false, "sonuc": "tamam", "gerekce": "Metindeki değişiklik denemedeki takılmaya bağlanmış." }
+      ]
+    },
+    {
+      "id": "gorev-mat-h4",
+      "baslik": "Evinde bir dik üçgen bul ve ölç",
+      "ders": "Matematik",
+      "hafta": 4,
+      "durum": "Öğretmen Revizyon İstedi",
+      "puan": 80,
+      "ogretmenNotu": { "puan": "3/5", "metin": "Hesabın doğru, sonuçlara birim yazmayı unutma." },
+      "kriterler": [
+        { "ad": "Ölçüm fotoğrafı", "zorunlu": true, "sonuc": "tamam", "gerekce": "Metre ile ölçülen kenarlar fotoğrafta görünüyor." },
+        { "ad": "Pisagor ile hesap", "zorunlu": true, "sonuc": "tamam", "gerekce": "a² + b² = c² adım adım uygulanmış." },
+        { "ad": "Birimlerin yazılması", "zorunlu": true, "sonuc": "eksik", "gerekce": "Sonuçlarda cm birimi yazılmamış." },
+        { "ad": "Ölçüm ile hesabın karşılaştırılması", "zorunlu": false, "sonuc": "tamam", "gerekce": "Ölçülen ve hesaplanan hipotenüs arasındaki fark yorumlanmış." }
+      ]
+    },
+    {
+      "id": "gorev-fen-h4",
+      "baslik": "Mutfakta bir yoğunluk deneyi tasarla",
+      "ders": "Fen Bilimleri",
+      "hafta": 4,
+      "durum": "Yapılacak",
+      "puan": null,
+      "ogretmenNotu": null,
+      "kriterler": [
+        { "ad": "Deney sorusu", "zorunlu": true, "sonuc": null, "gerekce": "Tek cümlelik, test edilebilir bir soru." },
+        { "ad": "Malzeme ve adımlar", "zorunlu": true, "sonuc": null, "gerekce": "Evde güvenle bulunabilecek malzemeler, sıralı adımlar." },
+        { "ad": "Gözlem fotoğrafı", "zorunlu": true, "sonuc": null, "gerekce": "Deneyin sonucunu gösteren en az 1 fotoğraf." },
+        { "ad": "Sonuç yorumu", "zorunlu": false, "sonuc": null, "gerekce": "Gözlemin yoğunluk kavramıyla açıklanması." }
+      ]
+    }
+  ]
+}
